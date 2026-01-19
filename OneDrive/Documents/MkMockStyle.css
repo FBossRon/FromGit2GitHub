@@ -1,0 +1,95 @@
+/* Box Model Hack */
+*{
+    box-sizing: border-box;
+  }
+  
+
+/* Nav Bar Coding */
+
+
+nav.CorpNav{
+    height:55%;
+    background-color: black;
+    padding: 25px 0px;
+    color: yellow;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav.TheGoods{
+    height:45%;
+    background-color: rgb(0,0,0,.65);
+    color: green;
+    display: flex; 
+}
+
+main{
+    background-image: url(https://images.ctfassets.net/nwksj2ft7iku/1ZmHy9NdSKVKrwRw3wwGJy/4582166976732a432768a2b88044ea84/battle-of-the-realms.jpeg);
+    height: 840px;
+    display: flex;
+    justify-content: right;
+
+}
+
+body{
+    background-image: url(https://images.ctfassets.net/nwksj2ft7iku/5yK90NwtUwrd44hhci7D1N/f782af13001008163acc6c1438fe4717/mid-bg.jpeg);
+}
+
+img.WB{
+    max-width: 10%;
+    height: auto;
+ }
+
+ .LogoLanguage{
+    width: 150px;
+    margin: none;
+    
+ }
+
+ .SMedia{
+    width: 60%;
+   
+ }
+
+ .Support{
+        width:40%;
+ }
+
+ .CorpNavRight{
+    width: 550px;
+    display: flex;
+    justify-content: flex-start;
+ }
+
+ li{
+    list-style-type: none;
+    display: inline; 
+ }
+
+ .NavBuy{
+    Width: 30%;
+ }
+
+
+ .CommBuy{
+    display:flex;
+ }
+ .Community{
+    width: 80%
+ }
+
+ .Buy{
+    Width:20%;
+ }
+
+.StickerOne{
+    width: 800px;
+    padding-top: 15em;
+} 
+
+Main a.MainButt{
+width: 400px;
+justify-content: center;
+margin-left: 100px;
+}
